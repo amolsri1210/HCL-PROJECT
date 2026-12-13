@@ -1,0 +1,12 @@
+segment_type,segment_value,manual_customers,pandas_customers,manual_churned,pandas_churned,manual_churn_pct,pandas_churn_pct,result
+Age Band,18-29 (Young Adult),1767,1767,238,238,13.47,13.47,PASS
+Age Band,30-44 (Mid Career),5099,5099,926,926,18.16,18.16,PASS
+Age Band,45-59 (Pre-Retirement),2757,2757,1144,1144,41.49,41.49,PASS
+Age Band,60+ (Senior),285,285,79,79,27.72,27.72,PASS
+Geography,Germany,2514,2514,856,856,34.05,34.05,PASS
+Geography,Spain,2420,2420,504,504,20.83,20.83,PASS
+Geography,France,4974,4974,1027,1027,20.65,20.65,PASS
+Product Count,1,4976,4976,1494,1494,30.02,30.02,PASS
+Product Count,2,4452,4452,485,485,10.89,10.89,PASS
+Product Count,3,348,348,291,291,83.62,83.62,PASS
+Product Count,4,132,132,117,117,88.64,88.64,PASS

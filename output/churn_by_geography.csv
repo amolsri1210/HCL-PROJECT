@@ -1,0 +1,4 @@
+geography,customers,churned,avg_balance,avg_credit_score,total_balance_at_risk,retained,churn_rate_pct
+Germany,2514,856,113323.6,650.9,96883016.65,1658,34.05
+Spain,2420,504,63463.48,648.0,34243163.37,1916,20.83
+France,4974,1027,61123.72,646.6,68225182.55,3947,20.65

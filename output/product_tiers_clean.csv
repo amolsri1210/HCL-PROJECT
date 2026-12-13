@@ -1,0 +1,5 @@
+num_of_products,product_bundle,cross_sell_level
+1,Single Product,Low
+2,Dual Product,Optimal
+3,Multi-Product,High
+4,Full Suite,Saturated

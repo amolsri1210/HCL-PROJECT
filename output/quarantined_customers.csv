@@ -1,0 +1,93 @@
+customer_id,raw_geography,gender,age,balance,num_of_products,exited,issue_reason
+15600047,France,Male,131,98915.59,2,0,Age Outlier (<18 or >95)
+15600049,,Male,39,122227.52,1,1,Missing Geography
+15600071,France,Male,10,0.0,2,0,Age Outlier (<18 or >95)
+15600217,France,Male,128,131725.24,2,0,Age Outlier (<18 or >95)
+15600377,Spain,Male,15,0.0,1,0,Age Outlier (<18 or >95)
+15600441,,Female,43,0.0,1,1,Missing Geography
+15600521,,Male,39,118150.73,1,0,Missing Geography
+15600758,,Male,36,0.0,1,1,Missing Geography
+15600894,,Male,44,149807.32,2,0,Missing Geography
+15601049,,Female,20,0.0,2,0,Missing Geography
+15601554,France,Female,16,61305.43,2,0,Age Outlier (<18 or >95)
+15601673,Spain,Male,109,141222.99,1,0,Age Outlier (<18 or >95)
+15601771,,Female,38,0.0,1,0,Missing Geography
+15601886,,Female,30,118881.66,1,0,Missing Geography
+15601932,,Male,32,118184.18,1,0,Missing Geography
+15602110,,Female,30,75745.58,2,0,Missing Geography
+15602350,France,Female,13,0.0,1,0,Age Outlier (<18 or >95)
+15602380,Germany,Female,11,157098.71,1,1,Age Outlier (<18 or >95)
+15602644,,Female,36,0.0,1,0,Missing Geography
+15602655,France,Female,108,130361.41,2,0,Age Outlier (<18 or >95)
+15602706,France,Male,16,113227.96,2,0,Age Outlier (<18 or >95)
+15602787,,Male,35,0.0,2,0,Missing Geography
+15602915,France,Female,41,-6343.12,2,0,Negative Balance
+15603115,,Female,34,0.0,1,0,Missing Geography
+15603398,France,Female,32,-6099.26,2,0,Negative Balance
+15603466,,Female,45,0.0,2,0,Missing Geography
+15603579,,Male,20,132289.48,1,0,Missing Geography
+15603640,Germany,Female,44,-2674.96,1,0,Negative Balance
+15603797,Germany,Female,14,120727.99,2,0,Age Outlier (<18 or >95)
+15603804,France,Male,16,115977.34,3,1,Age Outlier (<18 or >95)
+15603834,,Male,42,119509.88,1,0,Missing Geography
+15603873,France,Male,125,116204.5,1,0,Age Outlier (<18 or >95)
+15603932,,Male,32,111427.56,1,0,Missing Geography
+15604004,France,Female,28,-7830.01,1,0,Negative Balance
+15604141,France,Male,137,0.0,1,0,Age Outlier (<18 or >95)
+15604364,,Male,37,134893.91,2,0,Missing Geography
+15604406,,Male,47,121424.7,2,0,Missing Geography
+15604479,Spain,Female,137,0.0,1,0,Age Outlier (<18 or >95)
+15604699,Germany,Male,8,110003.26,1,1,Age Outlier (<18 or >95)
+15604716,France,Female,18,-7172.61,2,0,Negative Balance
+15604886,Spain,Male,38,-979.33,1,1,Negative Balance
+15604893,France,Female,13,137694.28,1,1,Age Outlier (<18 or >95)
+15604960,,Female,40,153241.44,2,1,Missing Geography
+15605005,,Male,36,0.0,2,0,Missing Geography
+15605017,Germany,Female,120,92461.94,1,0,Age Outlier (<18 or >95)
+15605103,France,Male,15,118073.41,2,0,Age Outlier (<18 or >95)
+15605240,Germany,Female,16,67844.38,2,1,Age Outlier (<18 or >95)
+15605267,,Female,47,0.0,2,1,Missing Geography
+15605352,,Male,46,0.0,1,0,Missing Geography
+15605447,,Male,23,0.0,2,0,Missing Geography
+15605759,,Male,24,143547.2,2,1,Missing Geography
+15605777,Germany,Female,14,127930.85,2,0,Age Outlier (<18 or >95)
+15605847,Spain,Female,47,-7239.75,1,0,Negative Balance
+15605856,,Male,32,115953.1,2,0,Missing Geography
+15605888,,Female,41,142605.08,1,0,Missing Geography
+15606046,,Male,38,102798.7,2,0,Missing Geography
+15606058,Germany,Male,109,80420.68,2,0,Age Outlier (<18 or >95)
+15606321,,Male,39,0.0,2,0,Missing Geography
+15606460,,Female,43,100734.91,1,0,Missing Geography
+15607016,,Female,44,0.0,1,1,Missing Geography
+15607032,France,Female,49,-6021.04,1,0,Negative Balance
+15607086,Spain,Female,51,-5621.15,1,0,Negative Balance
+15607246,Spain,Female,30,-6908.02,1,0,Negative Balance
+15607382,,Male,44,141370.77,1,1,Missing Geography
+15607389,,Male,38,0.0,1,0,Missing Geography
+15607506,Germany,Male,47,-7424.56,1,0,Negative Balance
+15607632,,Male,46,144267.45,1,1,Missing Geography
+15607637,France,Female,133,0.0,2,0,Age Outlier (<18 or >95)
+15607694,France,Male,25,-7666.21,2,0,Negative Balance
+15607696,,Male,28,82613.34,2,0,Missing Geography
+15607720,France,Female,9,0.0,1,0,Age Outlier (<18 or >95)
+15607765,Germany,Female,42,-3709.93,1,0,Negative Balance
+15607853,Germany,Female,38,-3570.38,2,0,Negative Balance
+15608042,France,Male,47,-2602.25,2,0,Negative Balance
+15608192,,Female,41,147370.78,2,0,Missing Geography
+15608295,Germany,Male,11,45911.62,1,0,Age Outlier (<18 or >95)
+15608321,,Male,32,139178.48,2,0,Missing Geography
+15608455,France,Male,124,0.0,1,0,Age Outlier (<18 or >95)
+15608600,,Female,58,176054.94,1,1,Missing Geography
+15608694,,Male,27,0.0,2,0,Missing Geography
+15608740,,Female,44,116472.13,2,1,Missing Geography
+15608763,France,Male,125,0.0,2,0,Age Outlier (<18 or >95)
+15608781,,Male,32,174978.02,1,1,Missing Geography
+15608963,,Male,58,134205.61,2,0,Missing Geography
+15608964,,Female,36,87510.82,2,0,Missing Geography
+15608978,Spain,Male,11,154648.65,2,0,Age Outlier (<18 or >95)
+15609236,France,Female,107,0.0,2,0,Age Outlier (<18 or >95)
+15609238,Germany,Female,132,93606.15,1,1,Age Outlier (<18 or >95)
+15609307,Spain,Female,122,124007.38,2,0,Age Outlier (<18 or >95)
+15609477,,Male,28,125822.95,2,0,Missing Geography
+15609592,France,Male,126,0.0,1,0,Age Outlier (<18 or >95)
+15609631,,Male,53,117425.35,1,0,Missing Geography

@@ -1,0 +1,10 @@
+Raw customer rows loaded: 10025
+Duplicate customer_id rows removed: 25
+Quarantined anomalous rows: 92
+  - Missing Geography: 45
+  - Age Outlier (<18 or >95): 32
+  - Negative Balance: 15
+Clean customers retained: 9908
+Zero-balance customers (valid & flagged): 3613 (churn rate: 18.93%)
+Churned customers: 2387
+Overall churn rate: 24.09%

@@ -1,0 +1,3 @@
+active_status,customers,churned,avg_balance,avg_credit_score,total_balance_at_risk,retained,churn_rate_pct
+Inactive,4732,1322,73692.28,646.5,110717956.71,3410,27.94
+Active,5176,1065,76080.88,649.4,88633405.86,4111,20.58

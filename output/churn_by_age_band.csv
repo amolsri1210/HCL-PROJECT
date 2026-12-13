@@ -1,0 +1,5 @@
+age_band,customers,churned,avg_balance,avg_credit_score,total_balance_at_risk,retained,churn_rate_pct
+18-29 (Young Adult),1767,238,76972.09,643.6,21326526.38,1529,13.47
+30-44 (Mid Career),5099,926,75391.55,648.8,78691952.81,4173,18.16
+45-59 (Pre-Retirement),2757,1144,73195.79,649.4,92687018.82,1613,41.49
+60+ (Senior),285,79,71138.75,648.2,6645864.56,206,27.72

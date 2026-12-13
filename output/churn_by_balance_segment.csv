@@ -1,0 +1,5 @@
+balance_segment,customers,churned,avg_balance,avg_credit_score,total_balance_at_risk,retained,churn_rate_pct
+Low (<$75K),543,167,60031.11,656.0,10110584.01,376,30.76
+Medium ($75K-$130K),3549,952,105825.56,648.3,100907320.83,2597,26.82
+High ($130K+),2203,584,151763.38,647.7,88333457.73,1619,26.51
+Zero Balance ($0),3613,684,0.0,646.7,0.0,2929,18.93
